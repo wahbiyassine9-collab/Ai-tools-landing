@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Best Free AI Tools 2025 — Free PDF</title>
+<style>
+  body {font-family: Arial, sans-serif; background: #f5f7fb; margin:0; padding:0;}
+  .container {max-width: 800px; margin: 50px auto; background:white; padding:30px; border-radius:12px; box-shadow:0 10px 25px rgba(0,0,0,0.1);}
+  h1 {font-size:28px; margin-bottom:10px; text-align:center;}
+  p {color:#555; line-height:1.6; margin-bottom:20px; text-align:center;}
+  ul {margin:20px 0; padding-left:20px;}
+  li {margin-bottom:8px;}
+  .btn {display:block; width:200px; margin:20px auto; padding:12px; background:#0b76ff; color:white; text-align:center; border-radius:10px; text-decoration:none; font-weight:bold;}
+  .small {font-size:12px; color:#888; text-align:center; margin-top:20px;}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>50 Best Free AI Tools (2025)</h1>
+  <p>Discover the ultimate list of AI tools for productivity, images, video, audio, business, and automation. Unlock the PDF now!</p>
+
+  <ul>
+    <li>1. ChatGPT – AI for text conversation & content creation</li>
+    <li>2. MidJourney – AI image generator</li>
+    <li>3. DALL·E – AI image generator by OpenAI</li>
+    <li>4. RunDiffusion – Free image generation AI</li>
+    <li>5. Stable Diffusion Web – AI image generator</li>
+    <li>6. Canva AI – Design & content AI assistant</li>
+    <li>7. Copy.ai – AI copywriting tool</li>
+    <li>8. Writesonic – AI writing & blogging</li>
+    <li>9. Jasper.ai – AI content generator</li>
+    <li>10. Notion AI – Productivity AI in Notion</li>
+    <li>11. Grammarly – AI writing assistant</li>
+    <li>12. ElevenLabs – AI voice generator</li>
+    <li>13. Murf.ai – AI voiceover</li>
+    <li>14. Synthesia.io – AI video creation</li>
+    <li>15. Lumen5 – AI video editor</li>
+    <li>16. Pictory.ai – AI video summarizer</li>
+    <li>17. Runway – AI video editor</li>
+    <li>18. Soundraw.io – AI music generator</li>
+    <li>19. Beatoven.ai – AI music creator</li>
+    <li>20. Kaiber.ai – AI video generator</li>
+    <li>21. Remove.bg – AI background remover</li>
+    <li>22. Cleanup.pictures – AI photo editor</li>
+    <li>23. LetsEnhance.io – AI image enhancer</li>
+    <li>24. Icon8 – AI photo & image tools</li>
+    <li>25. ReimagineHome – AI interior design</li>
+    <li>26. Tome.app – AI storytelling & presentation</li>
+    <li>27. Supernormal.ai – AI meeting notes</li>
+    <li>28. Gamma.app – AI presentation generator</li>
+    <li>29. Character.ai – AI chatbot creation</li>
+    <li>30. Chai – AI chatbot apps</li>
+    <li>31. CopyMonkey – AI ecommerce copy</li>
+    <li>32. Durable.co – AI website builder</li>
+    <li>33. Browse AI – AI web scraper</li>
+    <li>34. Taskade AI – AI productivity tool</li>
+    <li>35. Mem.ai – AI note taker</li>
+    <li>36. Rewind.ai – AI meeting recorder</li>
+    <li>37. Otter.ai – AI transcription</li>
+    <li>38. Fireflies.ai – AI meeting assistant</li>
+    <li>39. Timely.ai – AI time tracker</li>
+    <li>40. Tactiq.io – AI transcription for Zoom</li>
+    <li>41. Hemingway – AI content editor</li>
+    <li>42. Quillbot – AI paraphrasing tool</li>
+    <li>43. AISEO – AI content optimizer</li>
+    <li>44. Simplified – AI design & writing</li>
+    <li>45. MagickPen – AI writing assistant</li>
+    <li>46. Inkforall – AI SEO & content</li>
+    <li>47. Sudowrite – AI creative writing</li>
+    <li>48. Peppertype.ai – AI content assistant</li>
+    <li>49. Rytr – AI writing tool</li>
+    <li>50. Wordtune – AI rewrite & optimize</li>
+  </ul>
+
+  <a class="btn unlock-btn" href="#">Unlock Now</a>
+
+  <p class="small">By unlocking you may be asked to complete a short action (OGAds). All tools are free to use.</p>
+</div>
+
+<script>
+const OGADS_LOCKER = "OGADS_LOCKER_URL";  // ← Remplace par ton lien OGAds
+const N8N_WEBHOOK = "N8N_WEBHOOK_URL";    // ← Remplace par ton webhook n8n
+
+document.querySelector('.unlock-btn').addEventListener('click', async function(e){
+  e.preventDefault();
+  try {
+    await fetch(N8N_WEBHOOK, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({event:'click_unlock', ts:Date.now()})
+    });
+  } catch(e){console.log('tracking fail', e);}
+  window.location.href = OGADS_LOCKER;
+});
+</script>
+
+</body>
+</html>
